@@ -9,7 +9,7 @@ Skins designed to look as accurate to the iPod Classics as possible for **Y2Rebo
 
 | iPod Retro | iPod Classic |
 | --- | --- |
-| ![iPod Retro](screenshots/ipod-retro.png) | ![iPod Retro](screenshots/ipod-classic.png) |
+| ![iPod Retro]([screenshots/ipod-retro.png](https://github.com/ady707/y2reborn-ipod-skins/blob/main/screenshots/ipod-classic.JPG)) | ![iPod Retro]([screenshots/ipod-classic.png](https://github.com/ady707/y2reborn-ipod-skins/blob/main/screenshots/ipod-classic.JPG)) |
 
 ## Installation (Innioasis Y2 / Y2Reborn)
 
